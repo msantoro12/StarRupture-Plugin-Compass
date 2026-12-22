@@ -5,5 +5,5 @@
 - Fixes: Compass only touches the map-open flag on the game's own player controller, and a server rule lifted right after loading now applies the config at once.
 - Turning Compass or its markers off in the config now takes effect while you play, without a restart.
 - Fixes: features no longer stop working when the game spells an internal name with different capitals.
-- Needs Mod Loader 1.23.0 or newer; the server markers need 1.23.2
 - The compass looks up the new world's data again after you travel or reload
+- Needs Mod Loader 1.23.0 or newer; the server markers need 1.23.2
